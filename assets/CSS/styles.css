@@ -4,9 +4,13 @@
     box-sizing: border-box;
 }
 
+/* html{
+    scroll-behavior: smooth;
+} */
+
 body {
     font-family: "Poppins", sans-serif;
-    max-width: 1440px;
+   /* min-width: 300px; */
 }
 
 
@@ -195,6 +199,7 @@ header {
     display: flex;
     justify-content: space-between;
     margin-bottom: 18px;
+    gap: 12px;
 }
 
 .financeiro-card1,
@@ -202,7 +207,7 @@ header {
     background-color: #F4ECFC;
     border-radius: 12px;
     padding: 18px;
-    width: 100px;
+    width: 100%;
 
 }
 
@@ -575,6 +580,9 @@ nav {
     display: none;
 }
 
+  .baixar-code-desktop{
+    display: none;
+  }
 @media(min-width: 767px) {
 
     /* header e navbar */
@@ -629,13 +637,19 @@ nav {
     .article-div1,
     .article-div2 {
         flex-direction: row;
+        justify-content: center;
     }
 
     .caixa-passo1,
     .caixa-passo2,
     .caixa-passo3,
     .caixa-passo4 {
-        width: 400px;
+       flex: 1;
+    }
+
+    .fluxo{
+        justify-content: center;
+        align-items: center;
     }
 
     /* gestão financeira */
@@ -643,9 +657,8 @@ nav {
         gap: 16px;
     }
 
-    .financeiro-card1,
-    .financeiro-card2 {
-        width: 300px;
+    .financeiro-card1{
+        
     }
     .grafico > div{
         flex: 1;
@@ -660,6 +673,10 @@ nav {
     .grafico-sab {
         width: 100%;
     }
+
+    /* .resumo-financeiro {
+        max-width: 967px;
+    } */
 
     .gestao-financeira-texto ul,
     .gestao-estoque-texto ul {
@@ -687,6 +704,13 @@ nav {
     .caixa-passo3,
     .caixa-passo4 {
         height: 215px;
+    }
+
+    .funcionalidades{
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
     }
 
     .funcionalidades .article-div1-funcionalidades, .funcionalidades .article-div2-funcionalidades{
@@ -723,6 +747,21 @@ nav {
 @media(min-width:1440px) {
 
     /* Header e Hero */
+
+    nav{
+        display: flex;
+       flex-direction: row;
+       justify-content: space-between;
+       gap: 24px;
+    }
+
+    .baixar-code-desktop{
+        width: 175px;
+        border-radius: 12px;
+        background-color: #6D28B8;
+        color: #fff;
+        display: block;
+    }
 
     .hero {
         padding: 156px;
@@ -763,7 +802,11 @@ nav {
     .article-passos-fluxo {
         flex-direction: row;
         justify-content: center;
+        max-width: 100%;
+        padding: 12px;
     }
+
+
 
     /* Gestao financeira */
 
@@ -777,6 +820,16 @@ nav {
 
     .resumo-financeiro {
         width: 40%;
+       
+    }
+
+    /* .financeiro-card1{
+        width: 30%;
+    } */
+
+    .grafico {
+        width: 100%;
+        height: 320px;
     }
 
     .gestao-financeira-texto h2 {
@@ -784,7 +837,7 @@ nav {
     }
 
     .resumo-financeiro {
-        height: 530px;
+       height: 100%;
     }
 
     .br-desktop {
@@ -798,6 +851,8 @@ nav {
     li {
         font-size: 1.4rem;
     }
+
+  
 
     .grafico-seg {
         height: 180px;
@@ -844,6 +899,8 @@ nav {
     .financeiro-cards p {
         font-size: 1.2rem;
     }
+
+    /* estoque */
 
     .gestao-estoque {
         display: flex;
@@ -908,6 +965,8 @@ nav {
         width: 100%;
         max-width: 100%;
     }
+
+
 
     .caixa-funcionalidade {
         width: 500px;
