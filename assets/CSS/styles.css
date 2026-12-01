@@ -588,14 +588,14 @@ nav{
         height: 215px;
     }
 
-    .funcionalidades article-div1-funcionalidades, .funcionalidades article-div2-funcionalidades{
+    .funcionalidades .article-div1-funcionalidades, .funcionalidades .article-div2-funcionalidades{
        flex:1;
        }
 
        .funcionalidades .caixa-passo1, .funcionalidades .caixa-passo2, .funcionalidades .caixa-passo3, .funcionalidades .caixa-passo4{
         width: 100%;
    
-}
+    }
 
     footer ul{
         flex-direction:column
