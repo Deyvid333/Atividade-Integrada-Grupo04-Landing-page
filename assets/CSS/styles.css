@@ -36,7 +36,7 @@ header {
 
 .hero {
     padding: 16px;
-    background-image: linear-gradient(rgba(42, 15, 71, 0.70)), url("/assets/imagens/Foto-Hero.png");
+    background-image: linear-gradient(rgba(42, 15, 71, 0.70)), url("assets/imagens/Foto-Hero.png");
     background-size: cover;
     background-repeat: no-repeat;
     background-position: center top;
