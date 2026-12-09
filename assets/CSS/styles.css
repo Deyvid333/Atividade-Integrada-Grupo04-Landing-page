@@ -330,7 +330,7 @@ header {
 .gestao-financeira-texto ul,
 .gestao-estoque-texto ul {
     list-style-type: none;
-    list-style-image: url(/assets/imagens/Marcador.png);
+    list-style-image: url(../imagens/Marcador.png);
     margin-left: 36px;
 
 }
@@ -663,9 +663,7 @@ nav {
         gap: 16px;
     }
 
-    .financeiro-card1{
-        
-    }
+ 
     .grafico > div{
         flex: 1;
     }
