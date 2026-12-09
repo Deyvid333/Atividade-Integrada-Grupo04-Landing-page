@@ -36,7 +36,7 @@ header {
 
 .hero {
     padding: 16px;
-    background-image: linear-gradient(rgba(42, 15, 71, 0.70)), url("assets/imagens/Foto-Hero.png");
+   background-image: linear-gradient(rgba(42, 15, 71, 0.70), rgba(42, 15, 71, 0.70)), url("../imagens/Foto-Hero.png");
     background-size: cover;
     background-repeat: no-repeat;
     background-position: center top;
@@ -96,6 +96,11 @@ header {
     font-weight: 600;
     border: #ffffff 4px solid;
 
+}
+
+.hero-button-contato a {
+    text-decoration: none;
+    color:#FFF;
 }
 
 .fluxo,
@@ -544,9 +549,10 @@ footer ul {
     margin-bottom: 24px;
 }
 
-footer li {
+footer li a {
     color: #E3DAF0;
     margin-bottom: 14px;
+    text-decoration: none;
 }
 
 footer p {
