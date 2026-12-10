@@ -36,7 +36,7 @@ header {
 
 .hero {
     padding: 16px;
-    background-image: linear-gradient(rgba(42, 15, 71, 0.70)), url("/assets/imagens/Foto-Hero.png");
+   background-image: linear-gradient(rgba(42, 15, 71, 0.70), rgba(42, 15, 71, 0.70)), url("../imagens/Foto-Hero.png");
     background-size: cover;
     background-repeat: no-repeat;
     background-position: center top;
@@ -76,26 +76,33 @@ header {
     gap: 12px;
 }
 
-.hero-button button {
+.hero-button a {
     height: 46px;
     border-radius: 12px;
-    border: none;
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+    justify-content: center;
 }
 
 .hero-button-codigo {
     background-color: #F7B93E;
     color: #2A0F47;
-    font-family: "Poppins";
+    font-family: "Poppins", sans-serif;
     font-weight: 600;
 }
 
 .hero-button-contato {
     background: #2A0F47;
     color: #fff;
-    font-family: "Poppins";
+    font-family: "Poppins", sans-serif;
     font-weight: 600;
-    border: #ffffff 4px solid;
+  
+}
 
+.hero-button-contato a {
+    text-decoration: none;
+    color:#FFF;
 }
 
 .fluxo,
@@ -325,7 +332,7 @@ header {
 .gestao-financeira-texto ul,
 .gestao-estoque-texto ul {
     list-style-type: none;
-    list-style-image: url(/assets/imagens/Marcador.png);
+    list-style-image: url(../imagens/Marcador.png);
     margin-left: 36px;
 
 }
@@ -544,9 +551,10 @@ footer ul {
     margin-bottom: 24px;
 }
 
-footer li {
+footer li a {
     color: #E3DAF0;
     margin-bottom: 14px;
+    text-decoration: none;
 }
 
 footer p {
@@ -657,9 +665,7 @@ nav {
         gap: 16px;
     }
 
-    .financeiro-card1{
-        
-    }
+ 
     .grafico > div{
         flex: 1;
     }
@@ -761,6 +767,10 @@ nav {
         background-color: #6D28B8;
         color: #fff;
         display: block;
+        text-align: center;
+        padding-top: 6px;
+        padding-bottom: 6px;
+        text-decoration: none;
     }
 
     .hero {
@@ -1019,9 +1029,7 @@ nav {
     }
 
 
-    .lista-contato{
-        display: block;
-    }
+
 
     .texto-contato h2{
         font-size: 3.8rem;
